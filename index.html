@@ -1,0 +1,428 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Happy Birthday, Beautiful! 🎂✨</title>
+  
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700;900&family=Outfit:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,700;1,400&display=swap" rel="stylesheet">
+  
+  <!-- FontAwesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            luxurySilk: '#FFF2F4',
+            luxuryBlush: '#FFE3E7',
+            premiumRose: '#FF4D6D',
+            velvetPlum: '#2B1216',
+            mutedGold: '#D4AF37',
+          },
+          fontFamily: {
+            outfit: ['Outfit', 'sans-serif'],
+            playfair: ['Playfair Display', 'serif'],
+            cinzel: ['Cinzel', 'serif'],
+          }
+        }
+      }
+    }
+  </script>
+
+  <style>
+    html {
+      scroll-behavior: smooth;
+    }
+    
+    /* Elegant soft-glow romantic gradient layer */
+    .premium-gradient {
+      background: linear-gradient(135deg, #FFF2F4 0%, #FFE3E7 35%, #FFF0F2 70%, #FFEBEF 100%);
+    }
+
+    /* Elegant frosted glass card technique */
+    .glass-card {
+      background: rgba(255, 255, 255, 0.8);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      border: 1px solid rgba(255, 77, 109, 0.18);
+    }
+
+    .burst-heart {
+      position: absolute;
+      pointer-events: none;
+      animation: elegant-rise 1.2s cubic-bezier(0.25, 1, 0.5, 1) forwards;
+      z-index: 100;
+    }
+
+    @keyframes elegant-rise {
+      0% {
+        transform: translate(-50%, -50%) scale(0.5);
+        opacity: 1;
+      }
+      100% {
+        transform: translate(-50%, -140px) scale(1.1) rotate(var(--rot));
+        opacity: 0;
+      }
+    }
+  </style>
+</head>
+<body class="premium-gradient text-velvetPlum font-outfit overflow-x-hidden relative min-h-screen selection:bg-premiumRose selection:text-white">
+
+  <!-- Particle Interaction Layer -->
+  <div id="hearts-container" class="absolute inset-0 overflow-hidden pointer-events-none z-0"></div>
+
+  <!-- Hero Section: Enhanced Romantic Birthday Hook -->
+  <header class="min-h-screen flex flex-col justify-center items-center text-center px-6 relative overflow-hidden">
+    <!-- Layered Radial Ambient Lights for Deep Background Texture -->
+    <div class="absolute top-10 left-10 w-[30rem] h-[30rem] bg-[#FFD6E0] rounded-full filter blur-[120px] opacity-70 pointer-events-none"></div>
+    <div class="absolute bottom-10 right-10 w-[30rem] h-[30rem] bg-[#FFC4D6] rounded-full filter blur-[120px] opacity-60 pointer-events-none"></div>
+
+    <!-- High-End Structural Double Borders -->
+    <div class="absolute inset-4 border border-premiumRose/15 pointer-events-none rounded-[32px] hidden sm:block"></div>
+    <div class="absolute inset-6 border border-premiumRose/5 pointer-events-none rounded-[28px] hidden sm:block"></div>
+
+    <div class="relative z-10 max-w-4xl mx-auto space-y-8">
+      <!-- Sophisticated Interactive Indicator -->
+      <div class="inline-flex items-center gap-2 bg-white/90 border border-premiumRose/20 shadow-md rounded-full px-5 py-2 transform hover:scale-105 transition-all duration-300">
+        <span class="text-xs font-semibold uppercase tracking-[0.2em] text-premiumRose font-outfit"><i class="fa-solid fa-sparkles mr-1"></i> Tap Anywhere for Magic</span>
+      </div>
+
+      <!-- Restored & Re-styled High-Impact Headline -->
+      <h1 class="font-cinzel text-5xl sm:text-7xl md:text-8xl font-black tracking-tight leading-none text-velvetPlum drop-shadow-sm">
+        HAPPY BIRTHDAY <br class="hidden sm:inline"><span class="text-premiumRose">BEAUTIFUL</span> 🎂🎉
+      </h1>
+      
+      <!-- Romantic Signature Script Subtitle -->
+      <div class="max-w-xl mx-auto space-y-4">
+        <p class="font-playfair italic text-3xl md:text-4xl text-premiumRose/90 tracking-wide">
+          To Eniola, the queen of today.
+        </p>
+        <div class="flex items-center justify-center gap-3">
+          <div class="w-10 h-[1px] bg-premiumRose/30"></div>
+          <i class="fa-solid fa-heart text-premiumRose/40 text-xs"></i>
+          <div class="w-10 h-[1px] bg-premiumRose/30"></div>
+        </div>
+      </div>
+
+      <!-- Classic Twin Action Button Layout Layout -->
+      <div class="pt-6 flex flex-col sm:flex-row justify-center items-center gap-4 max-w-md mx-auto">
+        <a href="#letter-section" class="w-full sm:w-auto inline-flex justify-center items-center bg-premiumRose text-white px-8 py-4 rounded-full font-semibold tracking-wide shadow-xl shadow-premiumRose/20 hover:bg-velvetPlum transition-all duration-300 transform hover:-translate-y-0.5">
+          Open Your Letter
+        </a>
+        <a href="#audio-mood" class="w-full sm:w-auto inline-flex justify-center items-center bg-white border border-premiumRose/20 text-velvetPlum px-8 py-4 rounded-full font-semibold tracking-wide shadow-md hover:bg-luxurySilk transition-all duration-300 transform hover:-translate-y-0.5">
+          Listen to Our Song
+        </a>
+      </div>
+    </div>
+
+    <!-- Scrolling Anchor Indicator -->
+    <div class="absolute bottom-8 left-1/2 transform -translate-x-1/2 z-10 flex flex-col items-center gap-1.5 text-premiumRose/60">
+      <span class="text-[10px] uppercase tracking-[0.3em] font-bold animate-pulse">Scroll to Unveil</span>
+      <div class="w-[1px] h-10 bg-gradient-to-b from-premiumRose/60 to-transparent"></div>
+    </div>
+  </header>
+
+  <!-- Section 1: The Digital Love Letter -->
+  <section id="letter-section" class="py-24 px-6 relative z-10">
+    <div class="max-w-2xl mx-auto">
+      
+      <div class="text-center mb-12">
+        <span class="text-[11px] font-bold uppercase tracking-[0.3em] text-premiumRose/70 bg-white/80 px-3 py-1 rounded-full border border-premiumRose/10">Chapter One</span>
+        <h2 class="font-cinzel text-3xl font-bold tracking-wide text-velvetPlum mt-3">The Birthday Oration</h2>
+      </div>
+
+      <!-- Luxury Glassmorphic Letter Sheet -->
+      <div class="glass-card rounded-[32px] p-8 md:p-16 shadow-2xl relative overflow-hidden transition-all duration-500 hover:shadow-premiumRose/5">
+        <div class="absolute top-0 left-0 w-full h-[4px] bg-gradient-to-r from-premiumRose via-purple-300 to-premiumRose"></div>
+
+        <article class="space-y-8">
+          <header class="border-b border-premiumRose/10 pb-6">
+            <h3 class="font-playfair text-2xl md:text-3xl font-bold text-velvetPlum">
+              To the most beautiful girl in the world, <br>
+              <span class="text-premiumRose font-cinzel text-xl tracking-widest block mt-2 font-bold">ENIOLA ❤️✨</span>
+            </h3>
+          </header>
+
+          <div class="font-playfair text-xl text-velvetPlum/90 leading-relaxed space-y-6 font-light">
+            <p>
+              Happy Birthday, Eni baby! 🎂🥳🌹
+            </p>
+            <p>
+              Getting to know you these past few months has been the absolute best thing to happen to me all year 🥹💖. You are so special to me, and I’m incredibly grateful for every single moment we spend together 🥰💫.
+            </p>
+            <p>
+              I wish you the happiest of birthdays today! 🎉 May this new year of your life be filled with endless laughter, pure joy, and fulfilled wishes 🌟✨. 
+            </p>
+            
+            <!-- Highlighted Callout Box -->
+            <div class="relative py-5 my-8 px-6 bg-white/60 border-l-4 border-premiumRose rounded-r-2xl shadow-md">
+              <span class="absolute top-2 left-2 text-4xl text-premiumRose/10 font-serif pointer-events-none">“</span>
+              <p class="italic text-premiumRose font-semibold text-xl relative z-10 text-center">
+                Cheers to a beautiful new age and to many, many more birthdays celebrated together! 🥂💞
+              </p>
+            </div>
+
+            <p>
+              Have fun today, my favorite! I love you dear ❤️
+            </p>
+          </div>
+
+          <footer class="pt-8 border-t border-premiumRose/10 flex justify-end">
+            <div class="text-right">
+              <span class="font-outfit text-[10px] uppercase tracking-[0.25em] text-velvetPlum/50 block mb-1">Signed Devotedly,</span>
+              <p class="font-cinzel text-sm font-bold tracking-widest text-premiumRose">Your Favorite Person</p>
+            </div>
+          </footer>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section 2: Visual Memories & Sectional Gallery -->
+  <section id="gallery-section" class="py-24 px-6 bg-white/40 border-t border-b border-premiumRose/5 relative z-10">
+    <div class="max-w-5xl mx-auto">
+      
+      <div class="text-center mb-16">
+        <span class="text-[11px] font-bold uppercase tracking-[0.3em] text-premiumRose/70 bg-white/80 px-3 py-1 rounded-full border border-premiumRose/10">Chapter Two</span>
+        <h2 class="font-cinzel text-3xl font-bold tracking-wide text-velvetPlum mt-3">Moments of You</h2>
+        <div class="w-12 h-[1px] bg-premiumRose mx-auto mt-3"></div>
+      </div>
+      
+      <!-- Video Frame Segment -->
+      <div class="mb-20 max-w-3xl mx-auto bg-white p-4 rounded-[2rem] border border-premiumRose/10 shadow-xl">
+        <div class="aspect-video rounded-2xl overflow-hidden bg-black shadow-inner relative">
+          <iframe class="w-full h-full" src="https://drive.google.com/file/d/1RyQA9lKc5NCRKkpsTMV84UuOkHCU50da/preview" frameborder="0" allow="autoplay" allowfullscreen></iframe>
+        </div>
+        <p class="text-[11px] text-center uppercase tracking-widest text-velvetPlum/50 font-bold mt-4"><i class="fa-solid fa-film mr-1 text-premiumRose"></i> Custom Cinematic Playback</p>
+      </div>
+
+      <!-- Image Grid with Distinct Sectional Grades -->
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-12 max-w-4xl mx-auto">
+        
+        <!-- Frame 1: Sectional Grade I -->
+        <div class="space-y-4 transform hover:-translate-y-2 transition-transform duration-500">
+          <div class="bg-white p-4 rounded-[2.5rem] border border-premiumRose/10 shadow-xl relative">
+            <div class="absolute top-6 right-6 bg-premiumRose text-white text-xs font-bold px-4 py-1.5 rounded-full z-10 border border-white shadow-md tracking-widest uppercase">Grade I</div>
+            <div class="aspect-[3/4] w-full rounded-[1.8rem] overflow-hidden shadow-inner bg-luxurySilk">
+              <img class="w-full h-full object-cover transition-transform duration-700 hover:scale-110" src="https://i.postimg.cc/02CBQmGT/IMG-20260412-WA0051.jpg" alt="Eniola Portrait 1">
+            </div>
+          </div>
+          <div class="px-4 text-center md:text-left">
+            <h4 class="font-cinzel text-xl font-bold text-velvetPlum tracking-wide">Simply Gorgeous 😍</h4>
+            <p class="text-xs text-velvetPlum/60 font-bold mt-1 uppercase tracking-widest">Capture Index: Wave 0051</p>
+          </div>
+        </div>
+
+        <!-- Frame 2: Sectional Grade II -->
+        <div class="space-y-4 transform md:translate-y-8 hover:-translate-y-2 transition-transform duration-500">
+          <div class="bg-white p-4 rounded-[2.5rem] border border-premiumRose/10 shadow-xl relative">
+            <div class="absolute top-6 right-6 bg-velvetPlum text-white text-xs font-bold px-4 py-1.5 rounded-full z-10 border border-white shadow-md tracking-widest uppercase">Grade II</div>
+            <div class="aspect-[3/4] w-full rounded-[1.8rem] overflow-hidden shadow-inner bg-luxurySilk">
+              <img class="w-full h-full object-cover transition-transform duration-700 hover:scale-110" src="https://i.postimg.cc/xCYmck3p/IMG-20260608-WA0027-1.jpg" alt="Eniola Portrait 2">
+            </div>
+          </div>
+          <div class="px-4 text-center md:text-left">
+            <h4 class="font-cinzel text-xl font-bold text-velvetPlum tracking-wide">That Smile... ✨</h4>
+            <p class="text-xs text-velvetPlum/60 font-bold mt-1 uppercase tracking-widest">Capture Index: Wave 0027</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Section 3: Blueprint Grid -->
+  <section class="py-28 px-6 relative z-10">
+    <div class="max-w-5xl mx-auto">
+      
+      <div class="text-center mb-16">
+        <span class="text-[11px] font-bold uppercase tracking-[0.3em] text-premiumRose/70 bg-white/80 px-3 py-1 rounded-full border border-premiumRose/10">Curated Architecture</span>
+        <h2 class="font-cinzel text-3xl font-bold tracking-wide text-velvetPlum mt-3">The Eniola Blueprint</h2>
+      </div>
+      
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+        <!-- Card 1 -->
+        <div class="bg-white/90 border border-premiumRose/10 p-8 rounded-3xl shadow-sm hover:shadow-2xl hover:-translate-y-2 transition-all duration-500 group">
+          <div class="w-12 h-12 rounded-2xl bg-luxurySilk flex items-center justify-center text-premiumRose text-xl mb-6 group-hover:bg-premiumRose group-hover:text-white transition-colors duration-300">✨</div>
+          <h3 class="font-cinzel font-bold text-base tracking-wider mb-3 text-velvetPlum">Infinite Radiance</h3>
+          <p class="text-sm text-velvetPlum/80 leading-relaxed font-light">The effortless way you brighten up my everyday. Literally carrying the prettiest vibe in the room.</p>
+        </div>
+        
+        <!-- Card 2 -->
+        <div class="bg-white/90 border border-premiumRose/10 p-8 rounded-3xl shadow-sm hover:shadow-2xl hover:-translate-y-2 transition-all duration-500 group">
+          <div class="w-12 h-12 rounded-2xl bg-luxurySilk flex items-center justify-center text-premiumRose text-xl mb-6 group-hover:bg-premiumRose group-hover:text-white transition-colors duration-300">🥰</div>
+          <h3 class="font-cinzel font-bold text-base tracking-wider mb-3 text-velvetPlum">My Safe Haven</h3>
+          <p class="text-sm text-velvetPlum/80 leading-relaxed font-light">Getting to talk to you or be in your presence is my daily reset. No matter how busy or wild life gets.</p>
+        </div>
+        
+        <!-- Card 3 -->
+        <div class="bg-white/90 border border-premiumRose/10 p-8 rounded-3xl shadow-sm hover:shadow-2xl hover:-translate-y-2 transition-all duration-500 group">
+          <div class="w-12 h-12 rounded-2xl bg-luxurySilk flex items-center justify-center text-premiumRose text-xl mb-6 group-hover:bg-premiumRose group-hover:text-white transition-colors duration-300">📈</div>
+          <h3 class="font-cinzel font-bold text-base tracking-wider mb-3 text-velvetPlum">Favorite Addition</h3>
+          <p class="text-sm text-velvetPlum/80 leading-relaxed font-light">Without contest, the best addition to my entire year. Grateful is a massive understatement!</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- MOOD PREPARATION ZONE: Soundtrack Right Before Confession -->
+  <section id="audio-mood" class="py-20 px-6 bg-gradient-to-b from-transparent to-white/60 relative z-10 border-t border-premiumRose/5">
+    <div class="max-w-xl mx-auto text-center">
+      <span class="text-premiumRose bg-white border border-premiumRose/20 px-4 py-1.5 rounded-full text-xs font-bold uppercase tracking-[0.25em] mb-4 inline-block shadow-sm">Acoustic Prelude 🌸</span>
+      <h2 class="font-cinzel text-3xl font-bold tracking-wide mb-3 text-velvetPlum">Press Play Before Moving Forward</h2>
+      <p class="text-base text-velvetPlum/70 mb-8 max-w-sm mx-auto font-light">
+        I prepared this specific soundtrack to anchor this moment. Let the rhythm play as you descend to the final section. ❤️
+      </p>
+
+      <div class="bg-white p-3 rounded-[2.2rem] border border-premiumRose/10 shadow-2xl overflow-hidden transform hover:scale-[1.01] transition-all duration-300">
+        <iframe 
+          style="border-radius:20px" 
+          src="https://open.spotify.com/embed/track/5XeFesFbtLpXzIVDNQP22n?utm_source=generator&theme=0" 
+          width="100%" 
+          height="152" 
+          frameBorder="0" 
+          allowfullscreen="" 
+          allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" 
+          loading="lazy">
+        </iframe>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section 4: Highly Written Premium Confession Segment -->
+  <section id="last-thing" class="py-28 px-6 bg-gradient-to-b from-white/60 via-luxurySilk to-[#FFEBEF] relative z-10 border-t border-premiumRose/10">
+    <div class="max-w-xl mx-auto">
+      
+      <div class="text-center mb-10">
+        <span class="text-premiumRose text-xs font-bold uppercase tracking-[0.4em] block mb-2 font-outfit">The Final Threshold</span>
+        <div class="w-12 h-[2px] bg-premiumRose mx-auto"></div>
+      </div>
+
+      <!-- High End Presentation Box -->
+      <div class="bg-white rounded-[2.5rem] border border-premiumRose/10 p-8 md:p-12 shadow-2xl relative overflow-hidden text-center">
+        <div class="absolute top-0 right-0 w-32 h-32 bg-luxuryBlush rounded-full filter blur-2xl opacity-70 pointer-events-none"></div>
+
+        <div class="relative z-10 space-y-8">
+          
+          <!-- Cinematic Confession Statement -->
+          <div class="space-y-6 text-velvetPlum/90 font-playfair text-xl leading-relaxed font-light">
+            <p>
+              Beyond the beautiful celebrations, the wishes, and the laughter of today, there is a quiet reality I’ve carried close to my heart. Getting to share space with you has completely rewritten my year in the best possible way.
+            </p>
+            <p class="font-bold text-velvetPlum text-2xl">
+              I don't just want to be a passenger in your chapters; I want to build a whole beautiful book with you.
+            </p>
+          </div>
+
+          <!-- The Final Inscription Pitch -->
+          <div class="py-4">
+            <h4 class="font-cinzel text-2xl md:text-3xl font-black tracking-widest text-velvetPlum uppercase leading-snug">
+              I am completely falling for you, Eniola. <br>
+              <span class="text-premiumRose block mt-6 font-playfair italic text-4xl font-bold lowercase tracking-normal animate-pulse">will you be my girlfriend? 🥹💖</span>
+            </h4>
+          </div>
+
+          <!-- Interactive Choice Blocks -->
+          <div class="space-y-4 pt-4">
+            <p class="text-[10px] uppercase tracking-widest text-velvetPlum/50 font-bold">Respond Directly via Chat Below</p>
+            
+            <div class="grid grid-cols-1 gap-4">
+              <!-- YES Card Option -->
+              <div class="bg-velvetPlum text-white border border-transparent rounded-2xl p-5 text-center hover:bg-premiumRose transition-all duration-300 transform hover:scale-[1.02] cursor-default shadow-lg shadow-velvetPlum/10">
+                <span class="text-2xl font-bold tracking-widest block mb-1 font-cinzel">📱 YES</span>
+                <p class="text-[10px] font-bold tracking-widest uppercase opacity-75 mb-1">Send to DMs</p>
+                <p class="text-sm text-luxuryBlush/90 font-light">If you're completely ready for this beautiful adventure.</p>
+              </div>
+
+              <!-- NO Card Option -->
+              <div class="bg-white border-2 border-dashed border-premiumRose/30 rounded-2xl p-5 text-center hover:bg-luxurySilk hover:border-premiumRose transition-all duration-300 transform hover:scale-[1.02] cursor-default">
+                <span class="text-2xl font-bold tracking-widest block mb-1 text-velvetPlum font-cinzel">📱 NO</span>
+                <p class="text-[10px] font-bold tracking-widest uppercase text-premiumRose opacity-75 mb-1">Send to DMs</p>
+                <p class="text-xs text-velvetPlum/70 font-light">If you aren't ready yet or you don't want me.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="text-center pt-4 flex flex-col items-center justify-center">
+            <div class="w-10 h-10 rounded-full bg-luxurySilk text-premiumRose flex items-center justify-center animate-bounce shadow-md border border-premiumRose/20">
+              <i class="fa-solid fa-arrow-down"></i>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer Layout -->
+  <footer class="py-20 text-center bg-white/60 relative z-10 border-t border-premiumRose/5">
+    <p class="font-cinzel text-base font-bold tracking-widest text-premiumRose mb-2">Happiest Birthday, Eni Baby 🎂🌸</p>
+    <p class="text-[10px] tracking-[0.3em] uppercase text-velvetPlum/50 font-bold">Curated with Devotion • 2026</p>
+  </footer>
+
+  <!-- Fluid Interaction Elements Script -->
+  <script>
+    document.addEventListener('click', (e) => {
+      if (e.target.tagName.toLowerCase() === 'iframe' || e.target.tagName.toLowerCase() === 'video') return;
+
+      const heartsContainer = document.getElementById('hearts-container');
+      const burstSize = 6;
+
+      for (let i = 0; i < burstSize; i++) {
+        const heart = document.createElement('div');
+        heart.classList.add('burst-heart');
+        
+        const elements = ['❤️', '💖', '✨', '🌸', '💝'];
+        heart.innerText = elements[Math.floor(Math.random() * elements.length)];
+        
+        heart.style.left = `${e.clientX + window.scrollX}px`;
+        heart.style.top = `${e.clientY + window.scrollY}px`;
+        
+        const rotate = Math.random() * 60 - 30;
+        
+        heart.style.setProperty('--rot', `${rotate}deg`);
+        heart.style.fontSize = `${Math.random() * 12 + 14}px`;
+        
+        heartsContainer.appendChild(heart);
+
+        setTimeout(() => {
+          heart.remove();
+        }, 1200);
+      }
+    });
+
+    // Elegant Ambient Floating Elements
+    setInterval(() => {
+      const container = document.getElementById('hearts-container');
+      const ambientHeart = document.createElement('div');
+      ambientHeart.innerText = ['❤️', '💖', '🌸'][Math.floor(Math.random() * 3)];
+      ambientHeart.style.position = 'absolute';
+      ambientHeart.style.bottom = '-50px';
+      ambientHeart.style.left = `${Math.random() * 100}%`;
+      ambientHeart.style.fontSize = `${Math.random() * 12 + 10}px`;
+      ambientHeart.style.opacity = Math.random() * 0.3 + 0.1;
+      ambientHeart.style.transition = 'transform 9s linear, opacity 9s';
+      ambientHeart.style.pointerEvents = 'none';
+      
+      container.appendChild(ambientHeart);
+
+      setTimeout(() => {
+        ambientHeart.style.transform = `translateY(-${window.innerHeight + 100}px) rotate(${Math.random() * 80 - 40}deg)`;
+        ambientHeart.style.opacity = '0';
+      }, 50);
+
+      setTimeout(() => {
+        ambientHeart.remove();
+      }, 9050);
+    }, 2500);
+  </script>
+
+</body>
+</html>
